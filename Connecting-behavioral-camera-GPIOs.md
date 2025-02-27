@@ -80,6 +80,8 @@ or
 
 ![image](https://github.com/user-attachments/assets/f90e1e9b-653d-4eab-acb3-36fcbb4c0ce0)
 
+Remember you have to start acquisition (press play) in the camera acquisition software (either the camera's own software or Bonsai) for the trigger lines to work.
+
 # Save the configuration
 
 Take screenshots to document the settings you used.
