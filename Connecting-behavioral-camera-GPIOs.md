@@ -39,7 +39,7 @@ In this example, since we will configure line 2 as output and this is pin number
 
 _Opto-isolated lines need a pull-up resistor. Refer to the camera's operating manual for more information._
 
-# Connect the camera input and ground to a cable suitable for the external hardware digital output
+## Connect the camera input and ground to a cable suitable for the external hardware digital output
 
 In this example, since we will configure line 3 as input and this is pin number 1, we have to connect the green wire and its corresponding ground which is pin number 6 (brown wire) to a suitable connector.
 
@@ -66,15 +66,19 @@ Ensure that:
 
 ![image](https://github.com/user-attachments/assets/96e87cc5-00c1-46ce-8d28-6756b1eea15a)
 
-The trigger functionality will interplay with the acquisition settings (whether acquisition is continuous or frame by frame). 
+The trigger functionality will interplay with the acquisition settings. Setting Acquisition Mode: Continuous allows you to control when frames are aquired. In Acquisition Mode: SingleFrame, you will have to restart acquisition (click play in the camera acquisition software) in order to grab another frame.
 
 Depending on what you need, set:
-- the trigger selector to the desired functionality (in this example, Acquisition Start)
+- the trigger selector to start the frame acquisition (in this example, Frame Start)
 - the trigger mode to On
 - the trigger source to the input line (in this example, line 3)
-- the trigger activation to the desired functionality (in this example, Level High so that the camera is acquiring all the time the trigger line is HIGH).
+- the trigger activation to the desired functionality (in this example, Level High so that the camera is acquiring all the time the trigger line is HIGH, or Rising Edge if you want to acquire one frame every time a rising edge is detected on the trigger line).
 
-![image](https://github.com/user-attachments/assets/758a85be-ac94-412c-a142-0c11573ab4e6)
+![image](https://github.com/user-attachments/assets/fed949aa-6ffc-4123-8709-d696d8957e09)
+
+or
+
+![image](https://github.com/user-attachments/assets/f90e1e9b-653d-4eab-acb3-36fcbb4c0ce0)
 
 # Save the configuration
 
