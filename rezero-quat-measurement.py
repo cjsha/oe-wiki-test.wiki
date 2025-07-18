@@ -5,7 +5,7 @@ from mpl_toolkits.mplot3d import Axes3D
 from scipy.spatial.transform import Rotation
 import math
 
-q_0 = Rotation.from_quat([0, 0, 0, 1])  # Identity (no rotation)
+q_0 = Rotation.from_quat([0, 0, 0, 1])
 q_a = Rotation.from_quat([0, 0, math.sqrt(2)/2, math.sqrt(2)/2])
 q_b = Rotation.from_quat([0.5, 0.5, 0.5, 0.5])
 q_ab = q_b.inv() * q_a
@@ -54,7 +54,7 @@ ax2 = fig.add_subplot(143, projection='3d')
 plot_rotation(ax2, q_b, r'$q_b$ (90° around Z & 90° around X)', reference=q_0)
 
 ax4 = fig.add_subplot(144, projection='3d')
-plot_rotation(ax4, q_ab, r'$q_{ab}$ (90° around X)'+'\n'+r'$q_b$ zeroed at $q_a$', reference=q_0)
+plot_rotation(ax4, q_ab, r'$q_{ab}=q_{b}^{-1}\cdot q_{a}$ (90° around X)'+'\n'+r'$q_b$ zeroed at $q_a$', reference=q_0)
 
 plt.tight_layout()
 plt.show()
