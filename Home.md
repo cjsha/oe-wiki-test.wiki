@@ -1,1 +1,1 @@
-Welcome to the oe-wiki-test wiki!
+Welcome to the Open Ephys wiki!
